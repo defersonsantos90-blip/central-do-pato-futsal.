@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Central do Pato Futsal — notícias, jogos, resultados e novidades do futsal de Pato Branco.">
+<title>Central do Pato Futsal</title>
+<style>
+:root{--blue:#0755c9;--deep:#061b3d;--light:#eef5ff;--ink:#14233b;--muted:#64748b}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f7fb;color:var(--ink)}
+header{background:linear-gradient(120deg,#041b42,#0861dc);color:white;padding:22px 6% 28px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:52px;height:52px;border:2px solid white;border-radius:50%;display:grid;place-items:center;font-size:27px;background:#ffffff18}
+.brand h1{font-size:clamp(20px,4vw,29px);margin:0}.brand p{margin:4px 0 0;color:#d7e7ff;font-size:13px}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
+.hero{padding:42px 0 12px;max-width:760px}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:bold;color:#a9ceff}.hero h2{font-size:clamp(30px,6vw,48px);line-height:1.05;margin:12px 0}.hero p{color:#dceaff;line-height:1.6;max-width:560px}
+main{max-width:1100px;margin:0 auto;padding:30px 6% 60px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:12px 0 18px}.section-head h2{margin:0;font-size:24px}.section-head span{font-size:12px;color:var(--muted)}
+.feature{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}.panel,.card{background:white;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;box-shadow:0 6px 22px #0b28520a}
+.feature-main{min-height:250px;padding:26px;background:linear-gradient(135deg,#092958,#0870ed);color:white;display:flex;flex-direction:column;justify-content:end}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff55;border-radius:30px;padding:6px 10px;font-size:11px;font-weight:bold;width:max-content}.feature-main h3{font-size:27px;margin:14px 0 8px}.feature-main p{line-height:1.5;color:#e3efff;margin:0}
+.side{padding:20px}.side h3{margin:0 0 12px}.newsline{padding:13px 0;border-bottom:1px solid #e8edf4}.newsline:last-child{border:0}.newsline strong{display:block;font-size:14px}.newsline small{color:var(--muted);display:block;margin-top:5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:19px}.card .emoji{font-size:27px}.card h3{font-size:17px;margin:10px 0 7px}.card p{font-size:13px;color:var(--muted);line-height:1.5;margin:0}
+.notice{margin-top:25px;background:#e7f0ff;border:1px solid #c9ddff;border-radius:14px;padding:17px 19px;font-size:13px;line-height:1.5;color:#23436f}
+footer{background:var(--deep);color:#d4e3fa;padding:25px 6%;text-align:center;font-size:13px}footer strong{color:white}
+@media(max-width:720px){.feature{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.top{align-items:flex-start}nav{gap:12px}.hero{padding-top:30px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <div class="brand"><div class="logo">🦆</div><div><h1>Central do Pato Futsal</h1><p>Notícias • Jogos • Paixão</p></div></div>
+  <nav><a href="#inicio">Início</a><a href="#noticias">Notícias</a><a href="#jogos">Jogos</a><a href="#sobre">Sobre</a></nav>
+ </div>
+ <section class="hero" id="inicio">
+  <div class="eyebrow">A CASA DO TORCEDOR</div>
+  <h2>Tudo sobre o Pato Futsal, em um só lugar.</h2>
+  <p>Acompanhe notícias, resultados, contratações e novidades do futsal de Pato Branco.</p>
+ </section>
+</header>
+<main>
+ <div class="section-head" id="noticias"><h2>Em destaque</h2><span>Central do Pato Futsal</span></div>
+ <section class="feature">
+  <article class="panel feature-main">
+   <span class="tag">DESTAQUE</span>
+   <h3>As novidades do Pato Futsal começam aqui!</h3>
+   <p>Use este espaço para destacar a notícia mais importante do momento. Atualize o texto quando publicar uma nova informação.</p>
+  </article>
+  <aside class="panel side">
+   <h3>Últimas notícias</h3>
+   <div class="newsline"><strong>📰 Atualizações do elenco</strong><small>Publique aqui as novidades e informações confirmadas.</small></div>
+   <div class="newsline"><strong>⚽ Próximos desafios</strong><small>Adicione data, horário e adversário quando forem divulgados.</small></div>
+   <div class="newsline"><strong>🔵 Bastidores do Pato</strong><small>Curiosidades e informações do clube.</small></div>
+  </aside>
+ </section>
+ <div class="section-head" id="jogos" style="margin-top:34px"><h2>Acompanhe o Pato</h2><span>Conteúdo para o torcedor</span></div>
+ <section class="grid">
+  <article class="card"><div class="emoji">🗞️</div><h3>Notícias</h3><p>Informações, novidades e notícias sobre o Pato Futsal.</p></article>
+  <article class="card"><div class="emoji">📅</div><h3>Jogos e resultados</h3><p>Calendário, placares e resumo das partidas.</p></article>
+  <article class="card"><div class="emoji">🔄</div><h3>Mercado da bola</h3><p>Contratações, renovações e saídas do elenco, sempre com informação confirmada.</p></article>
+ </section>
+ <div class="notice" id="sobre"><strong>Sobre a página:</strong> A Central do Pato Futsal é um projeto independente de notícias e conteúdo para torcedores. Não é um canal oficial e não possui vínculo com o Pato Futsal. As informações devem ser conferidas antes da publicação.</div>
+</main>
+<footer><strong>Central do Pato Futsal 🦆</strong><br>Notícias • Jogos • Paixão<br><br>Projeto independente de conteúdo esportivo.</footer>
+</body>
+</html>
